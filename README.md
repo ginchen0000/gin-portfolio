@@ -1,3 +1,3 @@
-GIN Portfolio v0.3
+GIN Portfolio v0.4
 
-上傳全部檔案及子資料夾至 GitHub Pages 根目錄。舊專案詳細頁與 assets/nepal-poster.png 可刪除。此版為靜態前台，尚未串接後台。分類使用成果文字視覺，未放入未確認的作品圖片。
+完整上傳本資料夾內容至 GitHub Pages 根目錄。三個分類使用方格與原生 dialog。projects.js 為必要檔案。現有封面為文字與數據圖形；尚未提供正式作品圖像。可在各分類 HTML 的 tile-art 加入圖片，並在 dialog 的 article 加入圖片、影片及說明。尚未串接後台。
