@@ -1,3 +1,3 @@
-GIN Portfolio v0.2
+GIN Portfolio v0.3
 
-將本資料夾內容上傳 GitHub Repository 根目錄，Pages 選 main / root。各頁使用相對路徑。此版為靜態前台，尚未串接 Supabase、R2 或後台。品牌及數位分類使用成果摘要封面，視覺分類使用尼泊爾試作海報，正式公開前請確認素材及履歷資訊。未放入私人聯絡資料或履歷 PDF。
+上傳全部檔案及子資料夾至 GitHub Pages 根目錄。舊專案詳細頁與 assets/nepal-poster.png 可刪除。此版為靜態前台，尚未串接後台。分類使用成果文字視覺，未放入未確認的作品圖片。
